@@ -165,8 +165,8 @@ const config: Config = {
         ],
       },
       backgroundImage: {
-        "start": `url('${process.env.NODE_ENV === "production" ? "/SYSTEMMINDS" : ""}/images/work/bg-start.png')`,
-        "perk": `url('${process.env.NODE_ENV === "production" ? "/SYSTEMMINDS" : ""}/images/perks/perk-bg.png')`,
+        "start": `url('${process.env.DEPLOY_TARGET === "gh-pages" ? "/SYSTEMMINDS" : ""}/images/work/bg-start.png')`,
+        "perk": `url('${process.env.DEPLOY_TARGET === "gh-pages" ? "/SYSTEMMINDS" : ""}/images/perks/perk-bg.png')`,
       },
       blur: {
         220: '220px',

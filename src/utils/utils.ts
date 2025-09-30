@@ -1,7 +1,6 @@
 const getImagePrefix = () => {
-  return process.env.NODE_ENV === "production"
-    ? "/SYSTEMMINDS/"
-    : "";
+  const isGithubPages = process.env.DEPLOY_TARGET === "gh-pages";
+  return isGithubPages ? "/SYSTEMMINDS/" : "";
 };
 
 export { getImagePrefix };

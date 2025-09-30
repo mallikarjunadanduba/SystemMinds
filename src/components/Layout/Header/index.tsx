@@ -92,7 +92,8 @@ const Header: React.FC = () => {
             {/*  */}
             <button
               onClick={() => setNavbarOpen(false)}
-              className={`bg-[url('${process.env.NODE_ENV === "production" ? "/SYSTEMMINDS" : ""}/images/closed.svg')] bg-no-repeat bg-contain w-5 h-5 absolute top-0 right-0 mr-8 mt-8 dark:invert`}
+              style={{ backgroundImage: `url(${process.env.DEPLOY_TARGET === "gh-pages" ? "/SYSTEMMINDS" : ""}/images/closed.svg)` }}
+              className="bg-no-repeat bg-contain w-5 h-5 absolute top-0 right-0 mr-8 mt-8 dark:invert"
               aria-label="Close menu Modal"
             ></button>
           </div>

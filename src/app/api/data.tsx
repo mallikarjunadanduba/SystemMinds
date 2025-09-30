@@ -1,4 +1,5 @@
 import { title } from "process";
+import { getImagePrefix } from "@/utils/utils";
 
 export const footerlabels: { label: string; herf: string }[] = [
   { label: "Terms", herf: "#" },
@@ -21,7 +22,7 @@ export const pricedeta: {
   {
     title: "Bitcoin",
     short: "BTC/USD",
-    icon: `${process.env.NODE_ENV === "production" ? "/SYSTEMMINDS" : ""}/images/icons/icon-bitcoin.svg`,
+    icon: `${getImagePrefix()}images/icons/icon-bitcoin.svg`,
     background: "bg-warning bg-opacity-20",
     price: "$93,291.24",
     mark: "$94,040.99 (-0.9%)",
@@ -32,7 +33,7 @@ export const pricedeta: {
   {
     title: "Ethereum",
     short: "ETH/USD",
-    icon: `${process.env.NODE_ENV === "production" ? "/SYSTEMMINDS" : ""}/images/icons/icon-ethereum.svg`,
+    icon: `${getImagePrefix()}images/icons/icon-ethereum.svg`,
     background: "bg-light_grey",
     price: "$3,128.84",
     mark: "$4,878.26 (-35.9%)",
@@ -43,7 +44,7 @@ export const pricedeta: {
   {
     title: "Bitcoin Cash ",
     short: "BTC/USD",
-    icon: `${process.env.NODE_ENV === "production" ? "/SYSTEMMINDS" : ""}/images/icons/icon-bitcoin-circle.svg`,
+    icon: `${getImagePrefix()}images/icons/icon-bitcoin-circle.svg`,
     background: "bg-warning bg-opacity-20",
     price: "$443.27",
     mark: "$3,785.82 (-88.3%)",
@@ -54,7 +55,7 @@ export const pricedeta: {
   {
     title: "Litecoin",
     short: "LTC/USD",
-    icon: `${process.env.NODE_ENV === "production" ? "/SYSTEMMINDS" : ""}/images/icons/icon-litecoin.svg`,
+    icon: `${getImagePrefix()}images/icons/icon-litecoin.svg`,
     background: "bg-light_grey",
     price: "$86.11",
     mark: "$410.26 (-79.1%)",
@@ -65,7 +66,7 @@ export const pricedeta: {
   {
     title: "Solana",
     short: "SOL/USD",
-    icon: `${process.env.NODE_ENV === "production" ? "/SYSTEMMINDS" : ""}/images/icons/icon-solana.svg`,
+    icon: `${getImagePrefix()}images/icons/icon-solana.svg`,
     background: "bg-light_grey",
     price: "$238.70",
     mark: "$259.96 (-8.2%)",
@@ -76,7 +77,7 @@ export const pricedeta: {
   {
     title: "Dogecoin",
     short: "DOGE/USD",
-    icon: `${process.env.NODE_ENV === "production" ? "/SYSTEMMINDS" : ""}/images/icons/icon-dogecoin.svg`,
+    icon: `${getImagePrefix()}images/icons/icon-dogecoin.svg`,
     background: "bg-light_grey",
     price: "$0.394",
     mark: "$0.7316 (-46.2%)",
@@ -88,15 +89,15 @@ export const pricedeta: {
 
 export const portfolioData: { image: string; title: string }[] = [
   {
-    image: `${process.env.NODE_ENV === "production" ? "/SYSTEMMINDS" : ""}/images/portfolio/icon-wallet.svg`,
+    image: `${getImagePrefix()}images/portfolio/icon-wallet.svg`,
     title: "Manage your portfolio",
   },
   {
-    image: `${process.env.NODE_ENV === "production" ? "/SYSTEMMINDS" : ""}/images/portfolio/icon-vault.svg`,
+    image: `${getImagePrefix()}images/portfolio/icon-vault.svg`,
     title: "Vault protection",
   },
   {
-    image: `${process.env.NODE_ENV === "production" ? "/SYSTEMMINDS" : ""}/images/portfolio/icon-mobileapp.svg`,
+    image: `${getImagePrefix()}images/portfolio/icon-mobileapp.svg`,
     title: "Mobile apps",
   },
 ];
@@ -115,19 +116,19 @@ export const perksData: {
   space: string;
 }[] = [
   {
-    icon: `${process.env.NODE_ENV === "production" ? "/SYSTEMMINDS" : ""}/images/perks/icon-support.svg`,
+    icon: `${getImagePrefix()}images/perks/icon-support.svg`,
     title: "24/7 Support",
     text: "Need help? Get your requests solved quickly via support team.",
     space: "lg:mt-8",
   },
   {
-    icon: `${process.env.NODE_ENV === "production" ? "/SYSTEMMINDS" : ""}/images/perks/icon-community.svg`,
+    icon: `${getImagePrefix()}images/perks/icon-community.svg`,
     title: "Community",
     text: "Join the conversations on our worldwide OKEx communities",
     space: "lg:mt-14",
   },
   {
-    icon: `${process.env.NODE_ENV === "production" ? "/SYSTEMMINDS" : ""}/images/perks/icon-academy.svg`,
+    icon: `${getImagePrefix()}images/perks/icon-academy.svg`,
     title: "Academy",
     text: "Learn blockchain and<br /> crypto for free.",
     space: "lg:mt-4",
@@ -141,25 +142,25 @@ export const timelineData: {
   position: string;
 }[] = [
   {
-    icon: `${process.env.NODE_ENV === "production" ? "/SYSTEMMINDS" : ""}/images/timeline/icon-planning.svg`,
+    icon: `${getImagePrefix()}images/timeline/icon-planning.svg`,
     title: "Planning",
     text: "Map the project's scope and architecture",
     position: "md:top-0 md:left-0",
   },
   {
-    icon: `${process.env.NODE_ENV === "production" ? "/SYSTEMMINDS" : ""}/images/timeline/icon-refinement.svg`,
+    icon: `${getImagePrefix()}images/timeline/icon-refinement.svg`,
     title: "Refinement",
     text: "Refine and improve your solution",
     position: "md:top-0 md:right-0",
   },
   {
-    icon: `${process.env.NODE_ENV === "production" ? "/SYSTEMMINDS" : ""}/images/timeline/icon-prototype.svg`,
+    icon: `${getImagePrefix()}images/timeline/icon-prototype.svg`,
     title: "Prototype",
     text: "Build a working prototype to test your product",
     position: "md:bottom-0 md:left-0",
   },
   {
-    icon: `${process.env.NODE_ENV === "production" ? "/SYSTEMMINDS" : ""}/images/timeline/icon-support.svg`,
+    icon: `${getImagePrefix()}images/timeline/icon-support.svg`,
     title: "Support",
     text: "Deploy the product and ensure full support by us",
     position: "md:bottom-0 md:right-0",
